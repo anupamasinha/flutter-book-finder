@@ -55,6 +55,7 @@ class BookDetailsBloc extends Bloc<BookDetailsEvent, BookDetailsState> {
     SaveBookEvent event,
     Emitter<BookDetailsState> emit,
   ) async {
+
     final currentState = state;
     if (currentState is BookDetailsLoaded) {
       emit(BookDetailsSaving(
